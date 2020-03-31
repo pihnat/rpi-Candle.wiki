@@ -42,3 +42,6 @@ Right click the file and select Text Editor. Type the following into the file an
 
 ![](https://github.com/pihnat/Candle/blob/master/wiki/images/Desktop_shortcut.jpg)
 
+
+# How to build Candle for the Raspberry Pi using qt5:
+Coming soon.
