@@ -96,6 +96,6 @@ Now you're ready to build the application. In the bottom left of the window chan
 ![](https://github.com/pihnat/Candle/blob/master/wiki/images/Build_candle.png)
 
 Close qt and open **File Manager**. In the **/home/pi/Candle-master** folder you'll see a new folder called
-**build-candle-Desktop-Release** which contains the Candle executable and everything needed to run on the raspi. I renamed the folder Candle so it has a shorter name.
+**build-candle-Desktop-Release** which contains the Candle executable and everything needed to run on the raspi. I renamed the folder _Candle_ so it has a shorter name. You can move this folder to another raspi and run Candle there without requiring qt.
 
 ![](https://github.com/pihnat/Candle/blob/master/wiki/images/Build_candle_release.png)
