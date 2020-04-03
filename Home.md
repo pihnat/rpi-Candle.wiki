@@ -88,7 +88,7 @@ Note - if you downloaded the zip file from
 
 https://github.com/pihnat/Candle
 
-you won't have to edit the above two files since they already contain the changes.
+using the green **Clone or download** button you won't have to edit the above two files since they already contain the changes.
 
 
 Now you're ready to build the application. In the bottom left of the window change the build from **Debug** to **Release**. In the **Output Pane** select **Issues** and finally click the **Build Project** button. Wait till the Build is complete (the Build Progress indicator will turn green).
