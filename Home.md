@@ -38,7 +38,7 @@ To run Candle open the **Candle** folder in **File Manager** and double click **
 
 # Desktop shortcut:
 If you want a shortcut on the Desktop to run Candle firstly do a right click somewhere the desktop and select **Create a New Empty File**. Name it Candle.
-Right click the file and select **Text Editor**. Type the following into the file and save it (pay attention to upper and lower case characters):
+Right click the file and select **Text Editor**. Type the following into the file (pay attention to upper and lower case characters) and save it :
 
 ![](https://github.com/pihnat/Candle/blob/master/wiki/images/Desktop_shortcut.jpg)
 
