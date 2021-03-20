@@ -1,11 +1,10 @@
-Welcome to the Candle for raspi wiki!
+Welcome to the Candle_for_raspi wiki!
 
 This version of Candle runs very well on a Raspberry Pi 4. It can run on a raspi3 too but it's very sluggish - stick with a raspi4.
 
 # How to run Candle on a raspi:
 Run the raspi web browser & download the zip file from
-https://github.com/pihnat/rpi-Candle
-(for example the current version is  Candle_1.1.8_for_raspi4.zip)
+https://github.com/pihnat/rpi-Candle/releases/download/v1.1/Candle_1.1.8_for_raspi4.zip
 
 Open **File Manager** and double click the **Downloads** folder. Double click the zip file just downloaded.
 Click the **Extract files** button.
@@ -14,7 +13,7 @@ Click the **Extract files** button.
 
 
 
-To be sure things run with the right permissions just unzip into the **Home** folder.
+To be sure things run with the right permissions just unzip into the **/home/pi** folder.
 
 ![](https://github.com/pihnat/rpi-Candle/blob/master/wiki/images/Extract2.jpg)
 
@@ -27,7 +26,7 @@ Click the **Extract** button.
 
 
 Now you're ready to run Candle but just before you do check if the "ask options on launch" popup box is disabled. In **File Manager** go to the **Edit** menu and select **Preferences**. Make sure the box **Don't ask options on launch executable file** is ticked.
-
+ 
 ![](https://github.com/pihnat/rpi-Candle/blob/master/wiki/images/Preferences.jpg)
  
 
@@ -35,12 +34,20 @@ To run Candle open the **Candle** folder in **File Manager** and double click **
 
 ![](https://github.com/pihnat/rpi-Candle/blob/master/wiki/images/Candle_Executable.jpg)
 
+Note: to run Candle you do NOT need to install Qt5. Qt5 is only required if you want to modify the source code and re-compile it as described in the next section.
 
-# Desktop shortcut:
-If you want a shortcut on the Desktop to run Candle firstly do a right click somewhere the desktop and select **Create a New Empty File**. Name it Candle.
+### Desktop shortcut:
+If you want a shortcut on the Desktop to run Candle firstly do a right click somewhere the desktop and select **Create a New Empty File**. Name it **Candle.desktop**
+
 Right click the file and select **Text Editor**. Type the following into the file (pay attention to upper and lower case characters) and save it :
 
 ![](https://github.com/pihnat/rpi-Candle/blob/master/wiki/images/Desktop_shortcut.jpg)
+
+To replace the default desktop icon for the shortcut with a more suitable image I put a file called Candle.png in the Candle folder. The "icon=" line points to that file. You can use a different image by pointing to a different image file.
+
+
+***
+***
 
 
 # How to build Candle for the Raspberry Pi using qt5:
