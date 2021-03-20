@@ -45,7 +45,7 @@ Right click the file and select **Text Editor**. Type the following into the fil
 
 ![](https://github.com/pihnat/rpi-Candle/blob/master/wiki/images/Desktop_shortcut.jpg)
 
-To replace the default desktop icon for the shortcut with a more suitable image I put a file called Candle.png in the Candle folder. The "icon=" line points to that file. You can use a different image by pointing to a different image file.
+To replace the default desktop icon for the shortcut with a more suitable image I put a file called Candle.png in the Candle folder. The "Icon=" line points to that file. You can use a different image by pointing to a different image file.
 
 
 ***
