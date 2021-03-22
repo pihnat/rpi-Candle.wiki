@@ -39,7 +39,7 @@ To run Candle open the **Candle** folder in **File Manager** and double click **
 Note: to run Candle you do NOT need to install Qt5. Qt5 is only required if you want to modify the source code and re-compile it as described in the next section.
 
 ### Desktop shortcut:
-If you want a shortcut on the Desktop to run Candle firstly do a right click somewhere the desktop and select **Create a New Empty File**. Name it **Candle.desktop**
+If you want a shortcut on the Desktop to run Candle firstly do a right click somewhere on the desktop and select **Create a New Empty File**. Name it **Candle.desktop**
 
 Right click the file and select **Text Editor**. Type the following into the file (pay attention to upper and lower case characters) and save it :
 
