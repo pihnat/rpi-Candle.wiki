@@ -36,7 +36,13 @@ To run Candle open the **Candle** folder in **File Manager** and double click **
 
 ![](https://github.com/pihnat/rpi-Candle/blob/master/wiki/images/Candle_Executable.jpg)
 
-Note: to run Candle you do NOT need to install Qt5. Qt5 is only required if you want to modify the source code and re-compile it as described in the next section.
+Note 1: to run Candle you do NOT need to install Qt5. Qt5 is only required if you want to modify the source code and re-compile it as described in the next section.
+
+Note 2: after some discussion in closed issues #5 and #6, my 'Note 1' may not be strictly correct. I successfully run Candle on a raspi4 and Buster 'with desktop and recommended software' without Qt5, etc. But if you find that Candle won't run there's a chance it might need **libqt5serialport5-dev** to be installed (see issue #6). If so, open Terminal and type
+
+**sudo apt-get install libqt5serialport5-dev**
+
+If that solves the problem then open issue #6 and add a comment to confirm what you did.
 
 ### Desktop shortcut:
 If you want a shortcut on the Desktop to run Candle firstly do a right click somewhere on the desktop and select **Create a New Empty File**. Name it **Candle.desktop**
@@ -44,7 +50,7 @@ If you want a shortcut on the Desktop to run Candle firstly do a right click som
 Right click the file and select **Text Editor**. Type the following into the file (pay attention to upper and lower case characters) and save it :
 
 ![](https://github.com/pihnat/rpi-Candle/blob/master/wiki/images/Desktop_shortcut.jpg)
-
+ 
 To replace the default desktop icon for the shortcut with a more suitable image I put a file called Candle.png in the Candle folder. The "Icon=" line points to that file. You can use a different image by pointing to a different image file.
 
 
